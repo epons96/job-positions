@@ -35,7 +35,7 @@ A web application to list and search job offers, built with React, TypeScript an
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/job-positions.git
+git clone https://github.com/epons96/job-positions.git
 cd job-positions
 ```
 
